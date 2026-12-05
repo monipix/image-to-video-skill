@@ -1,0 +1,12 @@
+{
+  "name": "monipix-image-to-video",
+  "version": "1.0.0",
+  "description": "Animate still images into smooth AI videos with start/end frame interpolation, camera presets, motion intensity, and audio across 12 models.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://image-to-video.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "monipix-image-to-video",
+  "displayName": "Monipix Image to Video",
+  "version": "1.0.0",
+  "description": "Animate still images into smooth AI videos with start/end frame interpolation, camera presets, motion intensity, and audio across 12 models.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/image-to-video",
+  "repository": "https://github.com/monipix/image-to-video-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Animate this mountain landscape photo with a slow drone_pullback camera reveal and subtle motion",
+    "Interpolate smoothly from this start frame photo to this end frame photo using Seedance 2.5",
+    "Open Monipix Image to Video Studio to compare all 12 I2V models and camera presets"
+  ]
+}

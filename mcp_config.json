@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://image-to-video.plugins.monipix.com/mcp"
+    }
+  }
+}
